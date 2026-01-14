@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Espace vendeur — Zistoir Lokal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="assets/logo.png" alt="Zistoir Lokal">
+
+        <div class="search-bar">
+            <input type="text" placeholder="Rechercher...">
+            <button>🔍</button>
+        </div>
+
+       <nav>
+    <a href="index.html">Accueil</a>
+
+    <div class="dropdown">
+        <a href="produits.html">Produits ▼</a>
+        <ul class="dropdown-menu">
+            <li><a href="produits.html?cat=transformes">Produits transformés</a></li>
+            <li><a href="produits.html?cat=infusions">Infusions</a></li>
+            <li><a href="produits.html?cat=secs">Produits séchés</a></li>
+            <li><a href="produits.html?cat=coffrets">Coffrets & Cadeaux</a></li>
+        </ul>
+    </div>
+
+    <a href="producteurs.html">Producteurs</a>
+    <a href="nout-zistoir.html">Nout Zistoir</a>
+    
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+    
+    <a href="espace-client.html" title="Espace Client">👤</a>
+    <a href="espace-vendeur.html" title="Espace Vendeur">👨‍🌾</a>
+    <a href="panier.html" class="cta">Panier (<span id="cartCount">0</span>)</a>
+</nav>
+    </div>
+</header>
+
+
+  <main class="container">
+    <section class="dashboard-container">
+    <aside class="dashboard-sidebar seller-sidebar">
+        <div class="user-profile">
+            <div class="seller-badge">PRO</div>
+            <h3>Ferme de l'Est</h3>
+            <p>Vendeur certifié</p>
+        </div>
+        <nav class="dashboard-nav">
+            <a href="#" class="active">📊 Statistiques</a>
+            <a href="#">📦 Mes produits</a>
+            <a href="#">➕ Ajouter un produit</a>
+            <a href="#">🛒 Mes commandes</a>
+            <a href="#">💳 Mes paiements</a>
+            <a href="#" class="logout">Déconnexion</a>
+        </nav>
+    </aside>
+
+    <div class="dashboard-content">
+        <div class="dashboard-header">
+            <h2>Tableau de bord Vendeur</h2>
+            <div class="status-online">Boutique en ligne</div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span>Ventes du mois</span>
+                <strong>1 240,00 €</strong>
+            </div>
+            <div class="stat-card">
+                <span>Commandes</span>
+                <strong>18</strong>
+            </div>
+            <div class="stat-card">
+                <span>Vues produits</span>
+                <strong>452</strong>
+            </div>
+        </div>
+
+        <div class="card vendor-action-card">
+            <h3>Ajouter un nouveau produit</h3>
+            <p>Mettez en ligne vos dernières récoltes ou créations.</p>
+            <button class="btn">Ouvrir le formulaire d'ajout</button>
+        </div>
+
+        <div class="order-list card">
+            <h3>Dernières commandes à préparer</h3>
+            <table class="vendor-table">
+                <thead>
+                    <tr>
+                        <th>Client</th>
+                        <th>Produit</th>
+                        <th>Prix</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>M. Payet</td>
+                        <td>Confiture Letchis x2</td>
+                        <td>12,40 €</td>
+                        <td><button class="btn-sm">Valider l'envoi</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Zistoir Lokal</h3>
+            <p>Valoriser le péi, une histoire à la fois. La marketplace 100% réunionnaise en circuit court.</p>
+            <div class="social-icons">
+                <a href="#">FB</a> <a href="#">IG</a> <a href="#">LK</a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Nos Produits</a></li>
+                <li><a href="producteurs.html">Nos Producteurs</a></li>
+                <li><a href="nout-zistoir.html">Nout Zistoir</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Aide</h4>
+            <ul>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="espace-client.html">Mon Compte</a></li>
+                <li><a href="espace-vendeur.html">Espace Vendeur</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Légal</h4>
+            <ul>
+                <li><a href="mentions-legales.html">Mentions Légales</a></li>
+                <li><a href="mentions-legales.html">CGV / CGU</a></li>
+                <li><a href="mentions-legales.html">Politique RGPD</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Zistoir Lokal — Projet Pédagogique SAE BUT TC</p>
+    </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>

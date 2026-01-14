@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact — Zistoir Lokal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <img src="assets/logo.png" alt="Zistoir Lokal">
+
+        <div class="search-bar">
+            <input type="text" placeholder="Rechercher...">
+            <button>🔍</button>
+        </div>
+
+        <nav>
+    <a href="index.html">Accueil</a>
+
+    <div class="dropdown">
+        <a href="produits.html">Produits ▼</a>
+        <ul class="dropdown-menu">
+            <li><a href="produits.html?cat=transformes">Produits transformés</a></li>
+            <li><a href="produits.html?cat=infusions">Infusions</a></li>
+            <li><a href="produits.html?cat=secs">Produits séchés</a></li>
+            <li><a href="produits.html?cat=coffrets">Coffrets & Cadeaux</a></li>
+        </ul>
+    </div>
+
+    <a href="producteurs.html">Producteurs</a>
+    <a href="nout-zistoir.html">Nout Zistoir</a>
+    
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+    
+    <a href="espace-client.html" title="Espace Client">👤</a>
+    <a href="espace-vendeur.html" title="Espace Vendeur">👨‍🌾</a>
+    <a href="panier.html" class="cta">Panier (<span id="cartCount">0</span>)</a>
+</nav>
+    </div>
+</header>
+
+<section class="contact-container">
+    <div class="contact-info">
+        <h1>Nous contacter</h1>
+        <p class="page-intro">Une question, une suggestion ou envie de collaborer ? Notre équipe vous répond sous 24h.</p>
+        
+        <div class="info-item">
+            <strong>📍 Adresse</strong>
+            <p>Saint-Pierre, La Réunion</p>
+        </div>
+        <div class="info-item">
+            <strong>📧 Email</strong>
+            <p>contact@zistoirlokal.re</p>
+        </div>
+        <div class="info-item">
+            <strong>📞 Téléphone</strong>
+            <p>0262 00 00 00</p>
+        </div>
+    </div>
+
+    <div class="contact-form-card">
+        <form action="#">
+            <div class="form-group">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" placeholder="Votre nom" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="votre@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Sujet</label>
+                <select id="subject">
+                    <option value="info">Demande d'information</option>
+                    <option value="vendeur">Devenir vendeur</option>
+                    <option value="sav">Suivi de commande</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="Comment pouvons-nous vous aider ?" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-full">Envoyer le message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>Zistoir Lokal</h3>
+            <p>Valoriser le péi, une histoire à la fois. La marketplace 100% réunionnaise en circuit court.</p>
+            <div class="social-icons">
+                <a href="#">FB</a> <a href="#">IG</a> <a href="#">LK</a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h4>Navigation</h4>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Nos Produits</a></li>
+                <li><a href="producteurs.html">Nos Producteurs</a></li>
+                <li><a href="nout-zistoir.html">Nout Zistoir</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Aide</h4>
+            <ul>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="espace-client.html">Mon Compte</a></li>
+                <li><a href="espace-vendeur.html">Espace Vendeur</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Légal</h4>
+            <ul>
+                <li><a href="mentions-legales.html">Mentions Légales</a></li>
+                <li><a href="mentions-legales.html">CGV / CGU</a></li>
+                <li><a href="mentions-legales.html">Politique RGPD</a></li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Zistoir Lokal — Projet Pédagogique SAE BUT TC</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
